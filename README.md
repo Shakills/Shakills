@@ -12,7 +12,7 @@ I work in IT operations, mostly troubleshooting Windows and business application
 
 **[structured-output-eval](https://github.com/Shakills/structured-output-eval)** — experiment in extracting invoice fields into strict JSON. Includes labelled fixtures, validation, field-level metrics, a rules baseline and a compatible local LLM client. Live model evaluation is next.
 
-**[ai-ops-lab](https://github.com/Shakills/ai-ops-lab)** — batch report parsing, BM25 runbook search and IT ticket triage. Includes synthetic data, 13 unit tests and a small retrieval benchmark.
+**[ai-ops-lab](https://github.com/Shakills/ai-ops-lab)** — batch report parsing, BM25 runbook search and IT ticket triage. Includes synthetic data, 16 unit tests and a small retrieval benchmark.
 
 ## Other projects
 
