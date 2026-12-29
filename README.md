@@ -1,30 +1,26 @@
-# Hi, I'm Shakil
+# Shakil Selvam
 
-**IT Support & Automation | Applied AI Portfolio | Toronto, Ontario**
+IT support and automation · Toronto, ON
 
-I work in IT operations, supporting Windows and business applications, troubleshooting software issues, and building Python utilities to simplify repetitive workflows. I'm developing practical AI engineering skills through local language models, API integrations, and small automation experiments.
+I work in IT operations, mostly troubleshooting Windows and business applications and writing Python scripts for repetitive tasks. Recently I've been experimenting with running language models locally and using them for report analysis.
 
-[LinkedIn](https://www.linkedin.com/in/shakilrenesh) · [Web portfolio](https://shakilport.netlify.app/)
+[LinkedIn](https://www.linkedin.com/in/shakilrenesh) · [Portfolio](https://shakilport.netlify.app/)
 
-## Featured work
+## Projects
 
-| Project | Focus |
-| --- | --- |
-| [AI Operations Lab](https://github.com/Shakills/ai-ops-lab) | AI-assisted learning prototype: report analysis, source-grounded Q&A, IT ticket triage |
-| [Personal Portfolio](https://github.com/Shakills/Mypersonalport) | Front-end portfolio built with HTML, CSS and JavaScript |
-| [Salon Website](https://github.com/Shakills/Localsalonbusiness) | Responsive front-end design for a local business |
+**[ai-ops-lab](https://github.com/Shakills/ai-ops-lab)** — a Python experiment in batch report parsing, BM25 runbook search and IT ticket triage. Includes synthetic data, 13 unit tests and a small labelled retrieval benchmark. Next step: evaluate local model answers against cited sources.
 
-## Practical experience
+**[Personal portfolio](https://github.com/Shakills/Mypersonalport)** — HTML, CSS and JavaScript.
 
-- **Python automation:** built a Python/Tkinter Excel and CSV preparation utility for a workplace import workflow.
-- **Report analysis:** experimented with using Claude Code to process multiple text reports and generate detailed per-report analysis.
-- **Local model experimentation:** ran Qwen and Llama locally using Hermes Agent; explored OpenAI and Llama APIs in JupyterLab.
-- **Technical support:** Windows, business application troubleshooting, PowerShell, SQL queries, updates and imports.
+**[Salon website](https://github.com/Shakills/Localsalonbusiness)** — a front-end design for a local business.
 
-## Currently learning
+## Other things I've worked on
 
-PyTorch fundamentals · retrieval evaluation · LLM integration · cloud integrations and deployment
+- Python/Tkinter utility to prepare Excel and CSV files for an import workflow.
+- Claude Code experiment for processing multiple text reports and generating per-report analyses.
+- Qwen and Llama locally through Hermes Agent; OpenAI and Llama API experiments in JupyterLab.
+- Windows troubleshooting, PowerShell and SQL queries, updates and imports.
 
-I am looking for junior AI engineering, AI implementation, application support and automation opportunities where I can combine hands-on IT experience with applied AI development.
+Currently learning PyTorch fundamentals and how to evaluate retrieval and LLM-based applications. Open to junior AI, automation and application support roles.
 
-*Public demos use synthetic data. I do not publish employer records, credentials or proprietary systems.*
+Public demos use synthetic data; no employer records or proprietary systems are included.
