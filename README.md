@@ -6,13 +6,18 @@ I work in IT operations, mostly troubleshooting Windows and business application
 
 [LinkedIn](https://www.linkedin.com/in/shakilrenesh) · [Portfolio](https://shakilport.netlify.app/)
 
-## Projects
+## AI experiments
 
-**[ai-ops-lab](https://github.com/Shakills/ai-ops-lab)** — a Python experiment in batch report parsing, BM25 runbook search and IT ticket triage. Includes synthetic data, 13 unit tests and a small labelled retrieval benchmark. Next step: evaluate local model answers against cited sources.
+**[intent-router-lab](https://github.com/Shakills/intent-router-lab)** — train a small text classifier to route requests between AI workflows. TF-IDF, logistic regression, held-out evaluation and a low-score clarification route. 80 training examples, 20 test prompts; 19/20 correct before abstention on this small synthetic split.
 
-**[Personal portfolio](https://github.com/Shakills/Mypersonalport)** — HTML, CSS and JavaScript.
+**[structured-output-eval](https://github.com/Shakills/structured-output-eval)** — experiment in extracting invoice fields into strict JSON. Includes labelled fixtures, validation, field-level metrics, a rules baseline and a compatible local LLM client. Live model evaluation is next.
 
-**[Salon website](https://github.com/Shakills/Localsalonbusiness)** — a front-end design for a local business.
+**[ai-ops-lab](https://github.com/Shakills/ai-ops-lab)** — batch report parsing, BM25 runbook search and IT ticket triage. Includes synthetic data, 13 unit tests and a small retrieval benchmark.
+
+## Other projects
+
+- [Personal portfolio](https://github.com/Shakills/Mypersonalport) — HTML, CSS and JavaScript.
+- [Salon website](https://github.com/Shakills/Localsalonbusiness) — front-end design for a local business.
 
 ## Other things I've worked on
 
